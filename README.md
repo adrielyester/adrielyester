@@ -32,14 +32,13 @@ From Minas Gerais to IFSULDEMINAS, I'm a 16-year-old **IT student** turning C fu
   <img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
   <img align="left" alt="VS Code" title="VS Code" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
   <img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img align="left" alt="GitHub" title="GitHub" width="30px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/adrielyester/adrielyester/main/assets/github-blue.png" />
+  <img align="left" alt="GitHub" title="GitHub" width="30px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/adrielyester/adrielyester/main/github.png" />
   <img align="left" alt="Windows" title="Windows" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" />
   <img align="left" alt="Linux" title="Linux" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
-  <img align="left" alt="Beecrowd" title="Beecrowd" width="30px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/adrielyester/adrielyester/main/assets/beecrowd.png" />
-  <img align="left" alt="Neps Academy" title="Neps Academy" width="30px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/adrielyester/adrielyester/main/assets/neps-academy.png" />
+  <img align="left" alt="Beecrowd" title="Beecrowd" width="30px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/adrielyester/adrielyester/main/beecrowd.png" />
+  <img align="left" alt="Neps Academy" title="Neps Academy" width="30px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/adrielyester/adrielyester/main/neps-academy.png" />
 </p>
 <br clear="left" />
-
 
 ---
 
@@ -49,5 +48,3 @@ From Minas Gerais to IFSULDEMINAS, I'm a 16-year-old **IT student** turning C fu
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=adrielyester&show_icons=true&theme=tokyonight&count_private=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adrielyester&layout=compact&theme=tokyonight" />
 </p>
-
----
